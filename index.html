@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Popup Demo</title>
+    <script>
+        function displayDate() {
+            var d = new Date();
+            document.getElementById("dateBox").value = d.toLocaleDateString();
+        }
+
+        function factorial() {
+            var n = prompt("Enter a number");
+            var fact = 1;
+            for (var i = 1; i <= n; i++) {
+                fact = fact * i;
+            }
+            alert("Factorial of " + n + " is " + fact);
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="Display Date" onclick="displayDate()">
+    <input type="text" id="dateBox">
+    <input type="button" value="Calculate Factorial" onclick="factorial()">
+</body>
+</html>
